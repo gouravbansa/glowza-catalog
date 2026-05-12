@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "react": "latest",
+    "react-dom": "latest",
+    "lucide-react": "latest",
+    "framer-motion": "latest",
+    "next": "latest"
+  }
+}
